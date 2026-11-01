@@ -22,7 +22,7 @@ for (const viewport of viewports) {
     await page.setViewportSize(viewport);
     await page.goto('/writing/', { waitUntil: 'networkidle' });
     await expect(page.locator('.writing-feature__link')).toHaveCount(1);
-    await expect(page.locator('.writing-index__item')).toHaveCount(18);
+    await expect(page.locator('.writing-index__item')).toHaveCount(writingRoutes.length - 1);
     const navigationLabels = await page.getByRole('navigation', { name: 'Primary navigation' })
       .getByRole('link')
       .evaluateAll((links) => links.map((link) => link.getAttribute('aria-label') ?? link.textContent.trim()));
@@ -37,8 +37,9 @@ for (const viewport of viewports) {
     await page.goto('/writing/2025-05-30-call-me-jesse/', { waitUntil: 'networkidle' });
     await expect(page.getByRole('heading', { level: 1, name: 'Call Me Jessie' })).toBeVisible();
     await expect(page.locator('.writing-article__cover')).toHaveJSProperty('complete', true);
-    await page.goto('/writing/2026-10-16-the-future-of-cars-is-public-transport/', { waitUntil: 'networkidle' });
-    await expect(page.getByRole('heading', { level: 1, name: "The future of cars isn't flying cars. It's autonomous public transport." })).toBeVisible();
+    await page.goto('/writing/', { waitUntil: 'networkidle' });
+    await page.locator('.writing-feature__link').click();
+    await expect(page.getByRole('heading', { level: 1, name: "WebGPU exists. My iOS Simulator still can't draw." })).toBeVisible();
     for (const image of await page.locator('main img').all()) {
       await image.scrollIntoViewIfNeeded();
       await expect.poll(() => image.evaluate((element) => element.naturalWidth)).toBeGreaterThan(0);
@@ -54,7 +55,7 @@ test('Writing remains substantive and navigable without JavaScript', async ({ br
   await page.goto('/writing/');
   await expect(page.getByRole('heading', { level: 1, name: 'Writing' })).toBeVisible();
   await expect(page.locator('.writing-feature__link')).toHaveCount(1);
-  await expect(page.locator('.writing-index__item')).toHaveCount(18);
+  await expect(page.locator('.writing-index__item')).toHaveCount(writingRoutes.length - 1);
   await expect(page.getByRole('link', { name: 'ctw.studio home' })).toBeVisible();
   await page.getByRole('link', { name: 'About my name' }).first().click();
   await expect(page.getByRole('heading', { level: 1, name: 'Call Me Jessie' })).toBeVisible();

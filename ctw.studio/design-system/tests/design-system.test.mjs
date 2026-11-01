@@ -190,7 +190,7 @@ test("DESIGN.md follows alpha section order and owns machine-readable roles", ()
   }
 });
 
-test("route audit covers exactly 44 deployed routes by family", () => {
+test("route audit covers exactly 46 deployed routes by family", () => {
   const actualRoutes = discoverHtmlRoutes(
     join(studioDir, "dist"),
     "",
@@ -200,7 +200,7 @@ test("route audit covers exactly 44 deployed routes by family", () => {
   const preservedRoutes = [...manifest.routeContract.preservedRoutes].sort();
   const contentRoutes = actualRoutes.filter((route) => !redirectSources.includes(route));
 
-  assert.equal(expectedRoutes.length, 44);
+  assert.equal(expectedRoutes.length, 46);
   assert.deepEqual(manifest.routeContract.excludedTrees, ["nlesc"]);
   assert.deepEqual(redirectSources, ["/signals/roadmap/"]);
   assert.ok(preservedRoutes.every((route) => expectedRoutes.includes(route)));
@@ -223,7 +223,7 @@ test("route audit covers exactly 44 deployed routes by family", () => {
     assert.match(guideAudit, new RegExp(`>${family}<`));
     for (const route of routes) assert.ok(guideAudit.includes(`<code>${route}</code>`), route);
   }
-  assert.equal((guideAudit.match(/<tr>/g) ?? []).length - 1, 44);
+  assert.equal((guideAudit.match(/<tr>/g) ?? []).length - 1, 46);
   assert.deepEqual(
     [...guideTable.matchAll(/<code>([^<]+)<\/code>/g)].map((match) => match[1]).sort(),
     expectedRoutes,
