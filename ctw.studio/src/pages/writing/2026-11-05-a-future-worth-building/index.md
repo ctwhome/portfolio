@@ -6,7 +6,7 @@ date: "2026-11-05"
 category: "Digital Garden"
 ---
 
-Lately, I’ve been thinking about what happens when much of the work we do becomes something machines can handle.
+What happens when much of the work we do becomes something machines can handle?
 
 I see the beginnings of this in my own work. People are building tools they previously needed a software engineer to create. Following that thought further, I can imagine applications themselves becoming less visible. You ask for something, and the system brings together whatever is needed. How it works becomes a machine concern.
 
