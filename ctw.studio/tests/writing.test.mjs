@@ -7,9 +7,9 @@ import { writingRoutes } from './personal-portfolio-routes.mjs';
 const pages = new URL('../src/pages/writing/', import.meta.url);
 const mediaRoot = new URL('../public/writing/', import.meta.url);
 
-test('writing manifest defines exactly 20 unique safe normalized routes', () => {
-  assert.equal(writingRoutes.length, 20);
-  assert.equal(new Set(writingRoutes.map(({ slug }) => slug)).size, 20);
+test('writing manifest defines exactly 21 unique safe normalized routes', () => {
+  assert.equal(writingRoutes.length, 21);
+  assert.equal(new Set(writingRoutes.map(({ slug }) => slug)).size, 21);
   for (const { slug } of writingRoutes) assert.match(slug, /^\d{4}-\d{2}-\d{2}-[a-z0-9]+(?:-[a-z0-9]+)*$/);
   assert.ok(writingRoutes.some(({ slug }) => slug === '2025-05-30-call-me-jesse'));
   assert.ok(!writingRoutes.some(({ slug }) => slug === '30-05-2025-jesse'));
@@ -18,14 +18,15 @@ test('writing manifest defines exactly 20 unique safe normalized routes', () => 
 test('writing routes share one layout and retain required metadata and substantive prose', async () => {
   await access(new URL('index.astro', pages));
   await access(new URL('../../layouts/WritingLayout.astro', pages));
-  for (const { slug, title, category, date } of writingRoutes) {
+  for (const { slug, title, category, date, hasCover = true } of writingRoutes) {
     const markdown = await readFile(new URL(`${slug}/index.md`, pages), 'utf8');
     assert.match(markdown, /^layout:\s+['"]?\.\.\/\.\.\/\.\.\/layouts\/WritingLayout\.astro['"]?$/m, slug);
     assert.ok(markdown.includes(`title: "${title.replaceAll('"', '\\"')}"`) || markdown.includes(`title: '${title.replaceAll("'", "''")}'`), slug);
     assert.match(markdown, /^description:\s+\S.+$/m, slug);
     assert.match(markdown, new RegExp(`^category:\\s+["']?${category}["']?$`, 'm'), slug);
     assert.match(markdown, new RegExp(`^date:\\s+["']?${date}["']?$`, 'm'), slug);
-    assert.match(markdown, /^cover:\s+["']?\/writing\/.+\/media\/.+["']?$/m, slug);
+    if (hasCover) assert.match(markdown, /^cover:\s+["']?\/writing\/.+\/media\/.+["']?$/m, slug);
+    else assert.doesNotMatch(markdown, /^cover:/m, slug);
     assert.ok(markdown.replace(/^---[\s\S]*?---/, '').trim().length > 400, slug);
   }
 });
@@ -48,7 +49,8 @@ test('shared head receives article cover dimensions and alt text', async () => {
 });
 
 test('eager article covers stay below the archive transfer budget', async () => {
-  for (const { slug } of writingRoutes) {
+  for (const { slug, hasCover = true } of writingRoutes) {
+    if (!hasCover) continue;
     const markdown = await readFile(new URL(`${slug}/index.md`, pages), 'utf8');
     const cover = markdown.match(/^cover:\s+["']?(\/writing\/.+\/media\/.+?)["']?$/m)?.[1];
     assert.ok(cover, `${slug}: cover`);

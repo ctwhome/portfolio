@@ -18,5 +18,6 @@ export const writingRoutes = [
   { slug: '2025-10-05-remote-work-drives-productivity-and-wellbeing-while-cutting-costs-dramatically', oldSlug: '2025-10-05-Remote work drives productivity and wellbeing while cutting costs dramatically', title: 'Remote work drives productivity and wellbeing while cutting costs dramatically', category: 'Digital Garden', date: '2025-10-05' },
   { slug: '2026-09-12-realtime-ai-from-prediction-to-generated-worlds', title: 'Realtime AI: From Prediction to Generated Worlds', category: 'Digital Garden', date: '2026-09-12' },
   { slug: '2026-10-16-the-future-of-cars-is-public-transport', title: "The future of cars isn't flying cars. It's autonomous public transport.", category: 'Digital Garden', date: '2026-10-16' },
-  { slug: '2026-11-01-webgpu-ios-simulator-cannot-draw', title: "WebGPU exists. My iOS Simulator still can't draw.", category: 'Digital Garden', date: '2026-11-01' }
+  { slug: '2026-11-01-webgpu-ios-simulator-cannot-draw', title: "WebGPU exists. My iOS Simulator still can't draw.", category: 'Digital Garden', date: '2026-11-01' },
+  { slug: '2026-11-05-a-future-worth-building', title: 'A future worth building', category: 'Digital Garden', date: '2026-11-05', hasCover: false }
 ];

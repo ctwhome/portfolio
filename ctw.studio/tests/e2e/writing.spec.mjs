@@ -39,7 +39,7 @@ for (const viewport of viewports) {
     await expect(page.locator('.writing-article__cover')).toHaveJSProperty('complete', true);
     await page.goto('/writing/', { waitUntil: 'networkidle' });
     await page.locator('.writing-feature__link').click();
-    await expect(page.getByRole('heading', { level: 1, name: "WebGPU exists. My iOS Simulator still can't draw." })).toBeVisible();
+    await expect(page.getByRole('heading', { level: 1, name: 'A future worth building' })).toBeVisible();
     for (const image of await page.locator('main img').all()) {
       await image.scrollIntoViewIfNeeded();
       await expect.poll(() => image.evaluate((element) => element.naturalWidth)).toBeGreaterThan(0);
@@ -85,7 +85,7 @@ test('Writing index content clears the footer feedback control', async ({ page }
 });
 
 test('all Writing routes expose article metadata and reachable local media', async ({ request }) => {
-  for (const { slug, date } of writingRoutes) {
+  for (const { slug, date, hasCover = true } of writingRoutes) {
     const pathname = `/writing/${slug}/`;
     const response = await request.get(pathname);
     expect(response.ok(), slug).toBe(true);
@@ -94,7 +94,8 @@ test('all Writing routes expose article metadata and reachable local media', asy
     expect(html).toContain('<meta property="og:type" content="article">');
     expect(html).toContain('<meta property="article:author" content="Jessie Gonzalez">');
     expect(html).toContain(`<meta property="article:published_time" content="${date}T00:00:00.000Z">`);
-    expect(html).toMatch(/<meta property="og:image" content="https:\/\/ctw\.studio\/writing\/.+\/media\/.+">/);
+    if (hasCover) expect(html).toMatch(/<meta property="og:image" content="https:\/\/ctw\.studio\/writing\/.+\/media\/.+">/);
+    else expect(html).toContain('<meta property="og:image" content="https://ctw.studio/og-image.png">');
     expect(html).toMatch(/<meta property="og:image:alt" content="[^"]+">/);
     expect(html).toMatch(/<meta property="og:image:width" content="\d+">/);
     expect(html).toMatch(/<meta property="og:image:height" content="\d+">/);

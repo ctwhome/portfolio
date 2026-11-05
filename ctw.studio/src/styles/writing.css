@@ -43,6 +43,10 @@
   text-decoration: none;
 }
 
+.writing-feature__link:not(:has(.writing-feature__media)) {
+  grid-template-columns: minmax(0, 1fr);
+}
+
 .writing-feature__media {
   display: block;
   overflow: hidden;
