@@ -473,6 +473,21 @@
   ],
   "sources": [
     {
+      "id": "oecd-pisa-nl-2025",
+      "institution": "OECD",
+      "title": "PISA 2025 Results (Volume I): Netherlands",
+      "date": "2026-09-08",
+      "url": "https://www.oecd.org/en/publications/pisa-2025-results-volume-i-country-notes_2d4ff9ea-en/netherlands_1c998a42-en.html",
+      "geographyPopulation": "Netherlands; represented 15-year-old students enrolled in education",
+      "period": "PISA 2025 compared with 2022 and 2018",
+      "denominatorUnit": "Mean PISA score points for represented students, by domain",
+      "release": "PISA 2025 Volume I country note",
+      "evidenceType": "observation",
+      "role": "Separate edition update to the pinned 2012–2022 trajectory",
+      "interpretation": "Reading was lower than in 2022; mathematics and science were not statistically distinguishable from 2022. All three means were lower than in 2018.",
+      "caveat": "One or more sampling standards were not met; OECD cautions that estimates may be less certain or biased. No significant difference is not proof of no change."
+    },
+    {
       "id": "oecd-pisa-nl-2022",
       "institution": "OECD",
       "title": "PISA 2022 Results, Netherlands country note",

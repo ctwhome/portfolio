@@ -193,6 +193,16 @@
   ],
   "sources": [
     {
+      "id": "fao-sofia-2026",
+      "title": "The State of World Fisheries and Aquaculture 2026",
+      "publisher": "Food and Agriculture Organization of the United Nations",
+      "url": "https://www.fao.org/newsroom/detail/sofia-2026--global-fisheries-and-aquaculture-production-reaches-new-highs",
+      "publicationDate": "2026-06-16",
+      "accessed": "2026-12-01",
+      "role": "Separate edition update: global aquatic-animal production in 2024, in tonnes, excluding algae. Not a count of individual animals or a measure of stock status.",
+      "kind": "UN statistical assessment"
+    },
+    {
       "id": "owid-fao-slaughter",
       "title": "Yearly number of animals slaughtered for meat",
       "publisher": "Our World in Data, based on UN FAO data",
@@ -266,7 +276,7 @@
       "id": "fao-aquastat",
       "title": "AQUASTAT methodology: Water use",
       "publisher": "Food and Agriculture Organization of the United Nations",
-      "url": "https://www.fao.org/aquastat/en/overview/methodology/water-use",
+      "url": "https://www.fao.org/aquastat/en/overview/methodology/water-use/index.html",
       "publicationDate": "Living methodology",
       "accessed": "2026-07-22",
       "role": "Global freshwater-withdrawal shares and category definitions",
