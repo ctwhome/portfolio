@@ -2,7 +2,7 @@
   "meta": {
     "topic": "Demography, migration & aging",
     "brief": "006",
-    "dataUpdated": "2026-07-13",
+    "dataUpdated": "2026-12-16",
     "editorialReview": "2026-07-26",
     "updateStatus": "World Bank observations refreshed; curated Eurostat, CBS and projection evidence unchanged",
     "scope": "World, Europe / Netherlands, and selected Dutch regional comparisons"
@@ -75,107 +75,107 @@
         "WLD": [
           {
             "year": 2000,
-            "value": 6161528496
+            "value": 6161497476
           },
           {
             "year": 2001,
-            "value": 6244739668
+            "value": 6244705107
           },
           {
             "year": 2002,
-            "value": 6327171255
+            "value": 6327136548
           },
           {
             "year": 2003,
-            "value": 6409352386
+            "value": 6409321563
           },
           {
             "year": 2004,
-            "value": 6492354627
+            "value": 6492379354
           },
           {
             "year": 2005,
-            "value": 6575410029
+            "value": 6575490744
           },
           {
             "year": 2006,
-            "value": 6659536021
+            "value": 6659606683
           },
           {
             "year": 2007,
-            "value": 6744049498
+            "value": 6744059153
           },
           {
             "year": 2008,
-            "value": 6830080867
+            "value": 6830102408
           },
           {
             "year": 2009,
-            "value": 6916168196
+            "value": 6916197919
           },
           {
             "year": 2010,
-            "value": 7000860073
+            "value": 7000958339
           },
           {
             "year": 2011,
-            "value": 7086704141
+            "value": 7086820373
           },
           {
             "year": 2012,
-            "value": 7176482165
+            "value": 7176609206
           },
           {
             "year": 2013,
-            "value": 7265404737
+            "value": 7265492765
           },
           {
             "year": 2014,
-            "value": 7353532223
+            "value": 7353579155
           },
           {
             "year": 2015,
-            "value": 7441084771
+            "value": 7441161250
           },
           {
             "year": 2016,
-            "value": 7528221579
+            "value": 7528354948
           },
           {
             "year": 2017,
-            "value": 7613788655
+            "value": 7613964658
           },
           {
             "year": 2018,
-            "value": 7696159728
+            "value": 7696341789
           },
           {
             "year": 2019,
-            "value": 7777162476
+            "value": 7777340579
           },
           {
             "year": 2020,
-            "value": 7853863139
+            "value": 7853924528
           },
           {
             "year": 2021,
-            "value": 7919567995
+            "value": 7919937187
           },
           {
             "year": 2022,
-            "value": 7988550201
+            "value": 7989371865
           },
           {
             "year": 2023,
-            "value": 8062923417
+            "value": 8064119179
           },
           {
             "year": 2024,
-            "value": 8140897523
+            "value": 8142081411
           },
           {
             "year": 2025,
-            "value": 8215424893
+            "value": 8216360214
           }
         ],
         "NLD": [
@@ -281,18 +281,18 @@
           },
           {
             "year": 2025,
-            "value": 18087633
+            "value": 18087118
           }
         ]
       },
       "latest": {
         "WLD": {
           "year": 2025,
-          "value": 8215424893
+          "value": 8216360214
         },
         "NLD": {
           "year": 2025,
-          "value": 18087633
+          "value": 18087118
         }
       }
     },
@@ -310,7 +310,7 @@
         "WLD": [
           {
             "year": 2000,
-            "value": 6.8358
+            "value": 6.8359
           },
           {
             "year": 2001,
@@ -330,11 +330,11 @@
           },
           {
             "year": 2005,
-            "value": 7.2597
+            "value": 7.2596
           },
           {
             "year": 2006,
-            "value": 7.3391
+            "value": 7.339
           },
           {
             "year": 2007,
@@ -350,11 +350,11 @@
           },
           {
             "year": 2010,
-            "value": 7.5803
+            "value": 7.5802
           },
           {
             "year": 2011,
-            "value": 7.6632
+            "value": 7.6631
           },
           {
             "year": 2012,
@@ -362,55 +362,55 @@
           },
           {
             "year": 2013,
-            "value": 7.9223
+            "value": 7.9222
           },
           {
             "year": 2014,
-            "value": 8.0783
+            "value": 8.0782
           },
           {
             "year": 2015,
-            "value": 8.2584
+            "value": 8.2583
           },
           {
             "year": 2016,
-            "value": 8.4491
+            "value": 8.4489
           },
           {
             "year": 2017,
-            "value": 8.6553
+            "value": 8.6551
           },
           {
             "year": 2018,
-            "value": 8.8762
+            "value": 8.876
           },
           {
             "year": 2019,
-            "value": 9.1058
+            "value": 9.1056
           },
           {
             "year": 2020,
-            "value": 9.3319
+            "value": 9.3318
           },
           {
             "year": 2021,
-            "value": 9.5278
+            "value": 9.5277
           },
           {
             "year": 2022,
-            "value": 9.7392
+            "value": 9.7397
           },
           {
             "year": 2023,
-            "value": 9.9815
+            "value": 9.9822
           },
           {
             "year": 2024,
-            "value": 10.2018
+            "value": 10.203
           },
           {
             "year": 2025,
-            "value": 10.4024
+            "value": 10.404
           }
         ],
         "NLD": [
@@ -523,7 +523,7 @@
       "latest": {
         "WLD": {
           "year": 2025,
-          "value": 10.4024
+          "value": 10.404
         },
         "NLD": {
           "year": 2025,
@@ -1045,7 +1045,7 @@
       "id": "world-bank-population",
       "institution": "World Bank, sourced from UN Population Division and national statistical offices",
       "title": "World Development Indicators: Population, total (SP.POP.TOTL)",
-      "date": "2026-07-13 data update",
+      "date": "2026-12-16 data update",
       "url": "https://api.worldbank.org/v2/indicator/SP.POP.TOTL?format=json",
       "geographyPopulation": "World and Netherlands; de facto population counting all residents regardless of legal status or citizenship",
       "period": "2000–2025 annual estimates",
@@ -1059,7 +1059,7 @@
       "id": "world-bank-older-share",
       "institution": "World Bank, sourced from UN Population Division",
       "title": "World Development Indicators: Population ages 65 and above (SP.POP.65UP.TO.ZS)",
-      "date": "2026-07-13 data update",
+      "date": "2026-12-16 data update",
       "url": "https://api.worldbank.org/v2/indicator/SP.POP.65UP.TO.ZS?format=json",
       "geographyPopulation": "World and Netherlands; de facto resident population",
       "period": "2000–2025 annual estimates",
@@ -1158,7 +1158,7 @@
       "institution": "United Nations, Department of Economic and Social Affairs, Population Division",
       "title": "World Population Prospects 2024",
       "date": "2024 edition, pinned snapshot",
-      "url": "https://www.un.org/development/desa/pd/content/world-population-prospects-2024",
+      "url": "https://population.un.org/wpp",
       "geographyPopulation": "Netherlands; resident population by five-year age group",
       "period": "2050",
       "denominatorUnit": "Population aged 65+ per 100 aged 15–64",
