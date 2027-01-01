@@ -2,7 +2,7 @@
   "meta": {
     "topic": "Healthspan & care",
     "brief": "005",
-    "dataUpdated": "2026-07-13",
+    "dataUpdated": "2026-12-16",
     "editorialReview": "2026-07-26",
     "updateStatus": "Official API series refreshed; curated evidence unchanged",
     "scope": "World, Europe / Netherlands, and selected-country comparisons"
@@ -83,19 +83,19 @@
         "WLD": [
           {
             "year": 2000,
-            "value": 67.6505
+            "value": 67.6504
           },
           {
             "year": 2001,
-            "value": 67.9452
+            "value": 67.9451
           },
           {
             "year": 2002,
-            "value": 68.2314
+            "value": 68.2313
           },
           {
             "year": 2003,
-            "value": 68.5158
+            "value": 68.5157
           },
           {
             "year": 2004,
@@ -103,11 +103,11 @@
           },
           {
             "year": 2005,
-            "value": 69.1114
+            "value": 69.1115
           },
           {
             "year": 2006,
-            "value": 69.469
+            "value": 69.4691
           },
           {
             "year": 2007,
@@ -119,23 +119,23 @@
           },
           {
             "year": 2009,
-            "value": 70.3803
+            "value": 70.3804
           },
           {
             "year": 2010,
-            "value": 70.6826
+            "value": 70.6828
           },
           {
             "year": 2011,
-            "value": 70.9688
+            "value": 70.969
           },
           {
             "year": 2012,
-            "value": 71.2646
+            "value": 71.2647
           },
           {
             "year": 2013,
-            "value": 71.5335
+            "value": 71.5336
           },
           {
             "year": 2014,
@@ -143,23 +143,23 @@
           },
           {
             "year": 2015,
-            "value": 71.9656
+            "value": 71.9657
           },
           {
             "year": 2016,
-            "value": 72.1858
+            "value": 72.186
           },
           {
             "year": 2017,
-            "value": 72.3663
+            "value": 72.3665
           },
           {
             "year": 2018,
-            "value": 72.6442
+            "value": 72.6444
           },
           {
             "year": 2019,
-            "value": 72.8699
+            "value": 72.8701
           },
           {
             "year": 2020,
@@ -167,19 +167,19 @@
           },
           {
             "year": 2021,
-            "value": 71.2161
+            "value": 71.2165
           },
           {
             "year": 2022,
-            "value": 72.969
+            "value": 72.9697
           },
           {
             "year": 2023,
-            "value": 73.3302
+            "value": 73.3314
           },
           {
             "year": 2024,
-            "value": 73.4818
+            "value": 73.4831
           }
         ],
         "NLD": [
@@ -492,7 +492,7 @@
       "latest": {
         "WLD": {
           "year": 2024,
-          "value": 73.4818
+          "value": 73.4831
         },
         "NLD": {
           "year": 2024,
@@ -523,11 +523,11 @@
           },
           {
             "year": 2010,
-            "value": 1.4908
+            "value": 1.4909
           },
           {
             "year": 2022,
-            "value": 1.8609
+            "value": 1.8612
           }
         ],
         "NLD": [
@@ -708,7 +708,7 @@
       "latest": {
         "WLD": {
           "year": 2022,
-          "value": 1.8609
+          "value": 1.8612
         },
         "NLD": {
           "year": 2022,
@@ -827,7 +827,7 @@
       "id": "world-bank-life",
       "institution": "World Bank, sourced from UN Population Division and national statistics",
       "title": "World Development Indicators: Life expectancy at birth",
-      "date": "2026-07-13 data update",
+      "date": "2026-12-16 data update",
       "url": "https://api.worldbank.org/v2/indicator/SP.DYN.LE00.IN?format=json",
       "geographyPopulation": "World, Netherlands, Japan, United States; total populations",
       "period": "2000–latest available annual observation",
@@ -841,7 +841,7 @@
       "id": "world-bank-physicians",
       "institution": "World Bank, sourced from World Health Organization workforce data",
       "title": "World Development Indicators: Physicians",
-      "date": "2026-07-13 data update",
+      "date": "2026-12-16 data update",
       "url": "https://api.worldbank.org/v2/indicator/SH.MED.PHYS.ZS?format=json",
       "geographyPopulation": "World, Netherlands, Japan, United States; total populations",
       "period": "2000–latest available annual observation",

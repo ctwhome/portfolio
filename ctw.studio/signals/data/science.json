@@ -2,7 +2,7 @@
   "meta": {
     "topic": "Science & discovery",
     "brief": "004",
-    "dataUpdated": "2026-07-13",
+    "dataUpdated": "2026-12-16",
     "editorialReview": "2026-07-26",
     "updateStatus": "World Bank and Stanford series refreshed; curated evidence unchanged",
     "scope": "World, Europe / Netherlands, and selected-country comparisons"
@@ -78,99 +78,99 @@
         "WLD": [
           {
             "year": 2000,
-            "value": 2.045
+            "value": 2.0379
           },
           {
             "year": 2001,
-            "value": 2.0622
+            "value": 2.0561
           },
           {
             "year": 2002,
-            "value": 2.0264
+            "value": 2.0205
           },
           {
             "year": 2003,
-            "value": 2.0159
+            "value": 2.0114
           },
           {
             "year": 2004,
-            "value": 1.9674
+            "value": 1.9636
           },
           {
             "year": 2005,
-            "value": 1.9474
+            "value": 62126469.0288
           },
           {
             "year": 2006,
-            "value": 1.9595
+            "value": 120739713.9287
           },
           {
             "year": 2007,
-            "value": 1.9248
+            "value": 85921813.696
           },
           {
             "year": 2008,
-            "value": 1.9778
+            "value": 124798156.7546
           },
           {
             "year": 2009,
-            "value": 2.0139
+            "value": 139748925.915
           },
           {
             "year": 2010,
-            "value": 1.9989
+            "value": 120490545.8258
           },
           {
             "year": 2011,
-            "value": 1.9817
+            "value": 70265101.9283
           },
           {
             "year": 2012,
-            "value": 2.0129
+            "value": 128450585.6812
           },
           {
             "year": 2013,
-            "value": 1.9752
+            "value": 103533667.5753
           },
           {
             "year": 2014,
-            "value": 2.0866
+            "value": 64018564.5148
           },
           {
             "year": 2015,
-            "value": 2.1043
+            "value": 24102201.2467
           },
           {
             "year": 2016,
-            "value": 2.1487
+            "value": 12716471.0056
           },
           {
             "year": 2017,
-            "value": 2.142
+            "value": 2.1365
           },
           {
             "year": 2018,
-            "value": 2.2182
+            "value": 2.2127
           },
           {
             "year": 2019,
-            "value": 2.2634
+            "value": 2.2563
           },
           {
             "year": 2020,
-            "value": 2.4561
+            "value": 2.4484
           },
           {
             "year": 2021,
-            "value": 2.5228
+            "value": 2.4432
           },
           {
             "year": 2022,
-            "value": 2.5712
+            "value": 2.4857
           },
           {
             "year": 2023,
-            "value": 2.5974
+            "value": 2.5822
           }
         ],
         "NLD": [
@@ -268,7 +268,7 @@
           },
           {
             "year": 2023,
-            "value": 2.2672
+            "value": 2.3049
           }
         ],
         "USA": [
@@ -282,7 +282,7 @@
           },
           {
             "year": 2002,
-            "value": 2.5475
+            "value": 2.5474
           },
           {
             "year": 2003,
@@ -354,19 +354,19 @@
           },
           {
             "year": 2020,
-            "value": 3.4179
+            "value": 3.4145
           },
           {
             "year": 2021,
-            "value": 3.4689
+            "value": 3.4624
           },
           {
             "year": 2022,
-            "value": 3.4874
+            "value": 3.481
           },
           {
             "year": 2023,
-            "value": 3.4472
+            "value": 3.4359
           }
         ],
         "KOR": [
@@ -396,7 +396,7 @@
           },
           {
             "year": 2006,
-            "value": 2.6152
+            "value": 2.6151
           },
           {
             "year": 2007,
@@ -444,7 +444,7 @@
           },
           {
             "year": 2018,
-            "value": 4.2716
+            "value": 4.2715
           },
           {
             "year": 2019,
@@ -471,15 +471,15 @@
       "latest": {
         "WLD": {
           "year": 2023,
-          "value": 2.5974
+          "value": 2.5822
         },
         "NLD": {
           "year": 2023,
-          "value": 2.2672
+          "value": 2.3049
         },
         "USA": {
           "year": 2023,
-          "value": 3.4472
+          "value": 3.4359
         },
         "KOR": {
           "year": 2023,
@@ -1048,7 +1048,7 @@
       "id": "world-bank-rd",
       "institution": "World Bank, sourced from UNESCO Institute for Statistics",
       "title": "World Development Indicators: Research and development expenditure (% of GDP)",
-      "date": "2026-07-13 data update",
+      "date": "2026-12-16 data update",
       "url": "https://api.worldbank.org/v2/indicator/GB.XPD.RSDV.GD.ZS?format=json",
       "geographyPopulation": "World, Netherlands, United States, Korea; national and world aggregates",
       "period": "2000–latest available annual observation",
@@ -1062,7 +1062,7 @@
       "id": "world-bank-articles",
       "institution": "World Bank, sourced from U.S. National Science Foundation NCSES",
       "title": "World Development Indicators: Scientific and technical journal articles",
-      "date": "2026-07-13 data update",
+      "date": "2026-12-16 data update",
       "url": "https://api.worldbank.org/v2/indicator/IP.JRN.ARTC.SC?format=json",
       "geographyPopulation": "World, Netherlands, United States, Korea; national and world aggregates",
       "period": "2000–latest available annual observation",
